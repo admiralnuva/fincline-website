@@ -29,6 +29,40 @@ dialog{max-width:min(620px,94vw);width:95%;max-height:92vh;border:1px solid var(
 .workflow .section-head p,.workflow .flow-note{color:#685F54}
 .workflow .flow-card{border-color:#E0D9CE}
 .workflow .flow-card:not(:last-child):after{background:#F1EDE6;color:#8A7D6E}
+/* Homepage spacing and benefits refinement */
+.opening{padding:76px 0 66px}
+.opening h1{text-align:center;margin-bottom:36px}
+.cap{min-height:280px;padding-top:26px;padding-bottom:22px}
+.benefits,.audience,.workflow{padding:74px 0 80px}
+.benefits .section-head,.audience .section-head,.workflow .section-head{justify-content:center;text-align:center;margin-bottom:36px}
+.benefits{background:#f6f8fa;border-block:1px solid var(--line)}
+.benefit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.benefit{padding:3px 12px 3px 18px;border-left:3px solid var(--blue)}
+.benefit:nth-child(2){border-color:var(--copper)}
+.benefit:nth-child(3){border-color:var(--green)}
+.benefit:nth-child(4){border-color:var(--purple)}
+.benefit h3{font-size:19px;letter-spacing:-.025em;margin-bottom:10px}
+.benefit p{font-size:14px;line-height:1.65}
+.audience{border-top:0}
+.aud{padding:26px 24px;gap:12px}
+.workflow .flow-note{text-align:center;margin-top:24px}
+@media(max-width:1000px){
+  .opening{padding:58px 0 54px}
+  .cap{min-height:230px}
+  .benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+  .benefits,.audience,.workflow{padding:60px 0 64px}
+  .aud{padding:21px}
+}
+@media(max-width:650px){
+  .opening{padding:40px 0 42px}
+  .opening h1{margin-bottom:26px}
+  .cap{min-height:215px;padding-top:16px;padding-bottom:14px}
+  .benefits,.audience,.workflow{padding:44px 0 48px}
+  .benefits .section-head,.audience .section-head,.workflow .section-head{margin-bottom:28px}
+  .benefit-grid{gap:22px;grid-template-columns:1fr}
+  .benefit{padding-left:15px}
+  .aud{padding:20px}
+}
 </style>
 </head>
 <body>
@@ -42,19 +76,27 @@ dialog{max-width:min(620px,94vw);width:95%;max-height:92vh;border:1px solid var(
 <a class="cap" href="#pricing"><div class="cap-symbol" aria-hidden="true">◎</div><h3>Revenue Assurance</h3><p>Identify potential underbilling, supplier overcharges and differences from agreed pricing.</p><div class="capfoot"><span>Was the right amount billed?</span><span aria-hidden="true">↗</span></div></a>
 <a class="cap" href="#fia"><div class="cap-symbol" aria-hidden="true">✦</div><h3>Financial Intelligence</h3><p>Understand outstanding amounts, uncover exceptions and ask questions about your financial records.</p><div class="capfoot"><span>What do the numbers tell us?</span><span aria-hidden="true">↗</span></div></a>
 </div>
-<div class="trust"><span>Rules-driven matching</span><span>Explainable AI</span><span>Human confirmation</span><span>Traceable decisions</span></div>
 </div></section>
 
+<section class="benefits section" id="benefits"><div class="wrap">
+<div class="section-head"><h2>Less work. Greater financial clarity.</h2></div>
+<div class="benefit-grid">
+<article class="benefit"><h3>Save time</h3><p>Spend less time manually matching invoices, payments and financial records.</p></article>
+<article class="benefit"><h3>Protect your margins</h3><p>Identify missed billing, supplier overcharges and pricing discrepancies.</p></article>
+<article class="benefit"><h3>Improve cash visibility</h3><p>Understand what's been paid, what's outstanding and what requires attention.</p></article>
+<article class="benefit"><h3>Make informed decisions</h3><p>Get financial insights backed by actual records and explainable logic.</p></article>
+</div></div></section>
+
 <section class="audience section" id="audience"><div class="wrap">
-<div class="section-head"><h2>Who it's for</h2><p>Built for small businesses and the accounting professionals who support them.</p></div>
+<div class="section-head"><h2>Who it's for</h2></div>
 <div class="aud-grid">
-<article class="aud"><span class="mark" aria-hidden="true">▦</span><h3>Small business owners</h3><p>Know what you're owed, what you owe and where billing discrepancies may be affecting your business.</p></article>
-<article class="aud"><span class="mark" aria-hidden="true">≡</span><h3>Small business accountants</h3><p>Reconcile payments, investigate exceptions and validate invoices without losing the supporting evidence.</p></article>
+<article class="aud"><span class="mark" aria-hidden="true">▦</span><h3>Business owners</h3><p>Know what you're owed, what you owe and where billing discrepancies may be affecting your business.</p></article>
+<article class="aud"><span class="mark" aria-hidden="true">≡</span><h3>Accountants</h3><p>Reconcile payments, investigate exceptions and validate invoices without losing the supporting evidence.</p></article>
 <article class="aud"><span class="mark" aria-hidden="true">▤</span><h3>Accounting firms</h3><p>Deliver consistent reconciliation and financial insights for your small business clients, while retaining professional oversight.</p></article>
 </div></div></section>
 
 <section class="workflow section" id="workflow"><div class="wrap">
-<div class="section-head"><h2>How it works</h2><p>From your financial records to reviewed, traceable decisions.</p></div>
+<div class="section-head"><h2>How it works</h2></div>
 <div class="flow-grid">
 <article class="flow-card"><span class="stage">Optional</span><h3>Commercial terms</h3><p>Confirm POs, SOWs and agreed rates where applicable.</p></article>
 <article class="flow-card"><span class="stage">Import</span><h3>Invoices &amp; payments</h3><p>Bring in AP, AR, bank and credit card records.</p></article>
